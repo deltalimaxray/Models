@@ -8,3 +8,7 @@ the key is done.. there was another shape, in which picture - what was it, where
 
 <img src="https://github.com/deltalimaxray/Models/raw/main/ErinMJ.png?raw=true">
 almost as if fallen out of Heaven! (as if Ko hadn't programmed her body!) [hi]
+
+<img src="https://github.com/deltalimaxray/Models/raw/main/gothers&sons.jpg?raw=true"> 
+
+<img src="https://github.com/deltalimaxray/Models/raw/main/gothis&sons.jpg?raw=true">
